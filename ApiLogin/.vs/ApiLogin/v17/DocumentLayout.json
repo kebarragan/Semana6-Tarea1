@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\model\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\model\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\model\\usuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\model\\usuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\apilogin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\apilogin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|c:\\users\\kary\\documents\\uniandes\\aplicaciones web\\tareas\\semana 6\\apilogin\\apilogin\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2C586AD-B80E-4C05-8E1D-4CE37B229DF4}|ApiLogin\\ApiLogin.csproj|solutionrelative:apilogin\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 229,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioModel.cs",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Model\\UsuarioModel.cs",
+              "RelativeDocumentMoniker": "ApiLogin\\Model\\UsuarioModel.cs",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Model\\UsuarioModel.cs",
+              "RelativeToolTip": "ApiLogin\\Model\\UsuarioModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:35:52.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiLogin.csproj",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\ApiLogin.csproj",
+              "RelativeDocumentMoniker": "ApiLogin\\ApiLogin.csproj",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\ApiLogin.csproj",
+              "RelativeToolTip": "ApiLogin\\ApiLogin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T15:31:36.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiLogin\\appsettings.json",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\appsettings.json",
+              "RelativeToolTip": "ApiLogin\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T15:31:31.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiLogin\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiLogin\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T15:31:21.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Program.cs",
+              "RelativeDocumentMoniker": "ApiLogin\\Program.cs",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Program.cs",
+              "RelativeToolTip": "ApiLogin\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:29:02.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Model\\UsuarioViewModel.cs",
+              "RelativeDocumentMoniker": "ApiLogin\\Model\\UsuarioViewModel.cs",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Model\\UsuarioViewModel.cs",
+              "RelativeToolTip": "ApiLogin\\Model\\UsuarioViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:26:08.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "ApiLogin\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Kary\\Documents\\UNIANDES\\Aplicaciones Web\\Tareas\\Semana 6\\ApiLogin\\ApiLogin\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "ApiLogin\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:23:16.41Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

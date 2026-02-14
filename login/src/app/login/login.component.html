@@ -1,0 +1,39 @@
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+  <div class="card shadow-lg p-4" style="width: 400px;">
+    <h3 class="text-center mb-4">Iniciar Sesión</h3>
+
+    <form [formGroup]="frmLogin" (ngSubmit)="ingresar()">
+
+      
+      <div class="mb-3">
+        <label class="form-label">Correo</label>
+        <input type="email"
+               class="form-control"
+               formControlName="Email"
+               placeholder="correo@ejemplo.com">
+      </div>
+
+      
+      <div class="mb-3">
+        <label class="form-label">Contraseña</label>
+        <input type="password"
+               class="form-control"
+               formControlName="Contrasenia"
+               placeholder="********">
+      </div>
+
+      
+      <div *ngIf="errorMensaje" class="alert alert-danger">
+        {{ errorMensaje }}
+      </div>
+
+      
+      <div class="d-grid">
+        <button type="submit" class="btn btn-primary">
+          Ingresar
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>

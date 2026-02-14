@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "qgTFgDpfbx6wnNqwabZ6YrF+3m/tY4CGo9Lej6f8lO0=",
+  "Source": "ApiLogin",
+  "BasePath": "_content/ApiLogin",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
